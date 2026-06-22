@@ -1,0 +1,5 @@
+INSERT INTO players (id, currency, balance)
+VALUES
+    ('a0000000-0000-0000-0000-000000000001', 'eur', 10000),
+    ('a0000000-0000-0000-0000-000000000002', 'eur',  5000)
+ON CONFLICT (id) DO NOTHING;
